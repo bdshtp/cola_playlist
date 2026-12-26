@@ -1,32 +1,12 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/5da78e97ba945c99ab2f90ca5ce8f825.png!w80" group-title="Football",2026-12-27 00:45 | Kilmarnock vs Rangers | BLV 
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/8c88df221129169246c5b8a82955fa34.png!w80" group-title="Football",2026-12-27 05:00 | Utah Jazz vs Indiana Pacers | BLV 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://giovang.co/
-https://play3.ubiutpp.com/live/112875338864_3996777003_adaptive.m3u8?txSecret=f5bebe352dbc21437fe78775ed6af020&txTime=6B30246A&t=1798313562049
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/ac18ecfecac3af349477383866cf8ef5.png!w80" group-title="Football",2026-12-27 01:00 | Washington Wizards vs Portland Trail Blazers | BLV 
+https://play5.ubiutpp.com/live/123465546359_1731138907_adaptive.m3u8?txSecret=650bc144b5c57ed35a83e70cf8aa760a&txTime=6B305A9A&t=1798327434644
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/4150a647c6e381a69980e98bb86582a5.png!w80" group-title="Football",2026-12-27 06:00 | Brooklyn Nets vs New Orleans Pelicans | BLV 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://giovang.co/
-https://play4.ubiutpp.com/live/123825864265_2205142456_adaptive.m3u8?txSecret=691b3b8cfd02d58d1c950ccf9434806c&txTime=6B30246A&t=1798313562136
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/68d4b5edf560156939713dd5872a1627.png!w80" group-title="Football",2026-12-27 02:45 | LaLouvière vs CLB Waasland-Beveren | BLV BLV MOUNTAIN DEW
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXTVLCOPT:http-referrer=https://giovang.co/
-https://live05.wecile.app/live/87547578.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/5dbe320855e3ba772dbce54f940c6fa5.png!w80" group-title="Football",2026-12-27 03:00 | Newcastle United vs Manchester City | BLV BLV C2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXTVLCOPT:http-referrer=https://giovang.co/
-https://live05.wecile.app/live/08552895.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/4e67b14905a05af9e1bd04406bf8690f.png!w80" group-title="Football",2026-12-27 03:30 | Atlanta Hawks vs Charlotte Hornets | BLV BLV TARZAAN
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXTVLCOPT:http-referrer=https://giovang.co/
-https://live05.wecile.app/live/56998120.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/8c88df221129169246c5b8a82955fa34.png!w80" group-title="Football",2026-12-27 05:00 | Utah Jazz vs Indiana Pacers | BLV BLV POCARI
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXTVLCOPT:http-referrer=https://giovang.co/
-https://live05.wecile.app/live/19919577.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/4150a647c6e381a69980e98bb86582a5.png!w80" group-title="Football",2026-12-27 06:00 | Brooklyn Nets vs New Orleans Pelicans | BLV BLV TARZAAN
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXTVLCOPT:http-referrer=https://giovang.co/
-https://live05.wecile.app/live/56998120.m3u8
+https://play4.ubiutpp.com/live/12479209184_2864261268_adaptive.m3u8?txSecret=0b516657be962f909e3747929b08e007&txTime=6B305A9A&t=1798327434645
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/0dc24d08ef0b5584e0b70f967db64b36.png!w80" group-title="Football",2026-12-27 07:00 | Orlando Magic vs Toronto Raptors | BLV BLV  KHÔNG ĐỘ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://giovang.co/
