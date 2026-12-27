@@ -1,28 +1,16 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/8c88df221129169246c5b8a82955fa34.png!w80" group-title="Football",2026-12-27 05:00 | Utah Jazz vs Indiana Pacers | BLV 
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/9699f5f6a3261c965e09361142dbbdc9.png!w80" group-title="Football",2026-12-27 09:00 | Cartagines vs Alajuelense | BLV 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://giovang.co/
-https://play5.ubiutpp.com/live/123465546359_1731138907_adaptive.m3u8?txSecret=650bc144b5c57ed35a83e70cf8aa760a&txTime=6B305A9A&t=1798327434644
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/4150a647c6e381a69980e98bb86582a5.png!w80" group-title="Football",2026-12-27 06:00 | Brooklyn Nets vs New Orleans Pelicans | BLV 
+https://play.ubiutpp.com/live/112830645064_3029085812_adaptive.m3u8?txSecret=08aa4926bd2883b0337e6f117060aa77&txTime=6B30894D&t=1798339389518
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/f15ed15d914b6a608e9a396f03c755b0.png!w80" group-title="Football",2026-12-27 08:00 | Chicago Bulls vs Detroit Pistons | BLV 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://giovang.co/
-https://play4.ubiutpp.com/live/12479209184_2864261268_adaptive.m3u8?txSecret=0b516657be962f909e3747929b08e007&txTime=6B305A9A&t=1798327434645
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/0dc24d08ef0b5584e0b70f967db64b36.png!w80" group-title="Football",2026-12-27 07:00 | Orlando Magic vs Toronto Raptors | BLV BLV  KHÔNG ĐỘ
+https://play.ubiutpp.com/live/121509730161_1069244810_adaptive.m3u8?txSecret=ca189fafd6592ad926aeb5af7baa06f7&txTime=6B30894D&t=1798339389653
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/42d7b5ec22b2eb411d68f94a04eab742.png!w80" group-title="Football",2026-12-27 08:00 | Dallas Mavericks vs Phoenix suns | BLV 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://giovang.co/
-https://live05.wecile.app/live/41943555.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/f15ed15d914b6a608e9a396f03c755b0.png!w80" group-title="Football",2026-12-27 08:00 | Chicago Bulls vs Detroit Pistons | BLV BLV 247
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXTVLCOPT:http-referrer=https://giovang.co/
-https://live05.wecile.app/live/90865415.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/42d7b5ec22b2eb411d68f94a04eab742.png!w80" group-title="Football",2026-12-27 08:00 | Dallas Mavericks vs Phoenix suns | BLV BLV ROCKSTAR
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXTVLCOPT:http-referrer=https://giovang.co/
-https://live05.wecile.app/live/82054853.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/9699f5f6a3261c965e09361142dbbdc9.png!w80" group-title="Football",2026-12-27 09:00 | Cartagines vs Alajuelense | BLV BLV PEPSI
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXTVLCOPT:http-referrer=https://giovang.co/
-https://live05.wecile.app/live/59444581.m3u8
+https://play1.ubiutpp.com/live/124105631632_2178622412_adaptive.m3u8?txSecret=0c139fb4b276ed8c76b21bba2d77f5a4&txTime=6B30894D&t=1798339389654
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/848b21021b2a1db7bde95ea52a1e021b.png!w80" group-title="Football",2026-12-27 10:30 | Los Angeles Clippers vs Memphis Grizzlies | BLV BLV Cozy
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://giovang.co/
