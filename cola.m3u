@@ -1,44 +1,20 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/a5caa04e895b6b33ba8e816522795c30.png!w80" group-title="Football",2026-12-29 01:00 | Maritimo vs Braga | BLV 
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/884c1c1f5db46c170df3c34a8e213ec9.png!w80" group-title="Football",2026-12-29 08:00 | Đội bóng rổ Boston Celtics vs Cleveland Cavaliers | BLV 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://giovang.co/
-https://play2.ubiutpp.com/live/111520738083_2406243734.flv?txSecret=7eb352b136c78751bb0e39e06d8bbce4&txTime=6B32CAF2&t=1798487266936
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/e40a14044c93d0e5e2f9d558aa1640fa.png!w80" group-title="Football",2026-12-29 01:00 | Al Ahly vs Al Ittihad Alexandria | BLV 
+https://play2.ubiutpp.com/live/12328902211_4058503466.flv?txSecret=aef3df48a01cdcc68d74c46eea75d019&txTime=6B332CDA&t=1798512330995
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/e299ddecec93dc5c8db83b1761e2fa1f.png!w80" group-title="Football",2026-12-29 07:30 | Toronto Raptors vs New Orleans Pelicans | BLV 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://giovang.co/
-https://play3.ubiutpp.com/live/113390212037_2028937686.flv?txSecret=b7ebec72ba300c63d3e0ef87161fc22e&txTime=6B32CAF2&t=1798487266936
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/5001f3461f97fc8f251c2ccaa73d76bc.png!w80" group-title="Football",2026-12-29 01:00 | CLB Olympic El Qanal vs CLB Petrojet | BLV 
+https://play4.ubiutpp.com/live/121611970892_3293963483.flv?txSecret=f516fe4aa1b517a5b2c759de3937e8d1&txTime=6B332CDA&t=1798512330994
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/da3c882a7e0bc592b4c1ba9d8c5fb68d.png!w80" group-title="Football",2026-12-29 09:00 | Phoenix suns vs Golden State Warriors | BLV 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://giovang.co/
-https://play1.ubiutpp.com/live/114118158212_4154045469.flv?txSecret=4051460d66df6680451437077d9f8e96&txTime=6B32CAF2&t=1798487266936
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/6a2005d20c872db3173d2bf995768055.png!w80" group-title="Football",2026-12-29 01:45 | Gil Vicente vs Arouca | BLV 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXTVLCOPT:http-referrer=https://giovang.co/
-https://play5.ubiutpp.com/live/113397595052_404854002.flv?txSecret=5d8b060a6ab701dceff47641c4bd145e&txTime=6B32CAF2&t=1798487266937
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/83aa826e3c45d5047a8c917fb0b41a5e.png!w80" group-title="Football",2026-12-29 03:45 | Porto vs CLB Nacional | BLV BLV MOUNTAIN DEW
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXTVLCOPT:http-referrer=https://giovang.co/
-https://live05.wecile.app/live/87547578.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/e299ddecec93dc5c8db83b1761e2fa1f.png!w80" group-title="Football",2026-12-29 07:30 | Toronto Raptors vs New Orleans Pelicans | BLV BLV POCARI
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXTVLCOPT:http-referrer=https://giovang.co/
-https://live05.wecile.app/live/19919577.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/884c1c1f5db46c170df3c34a8e213ec9.png!w80" group-title="Football",2026-12-29 08:00 | Đội bóng rổ Boston Celtics vs Cleveland Cavaliers | BLV BLV Cozy
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXTVLCOPT:http-referrer=https://giovang.co/
-https://live05.wecile.app/live/87379114.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/da3c882a7e0bc592b4c1ba9d8c5fb68d.png!w80" group-title="Football",2026-12-29 09:00 | Phoenix suns vs Golden State Warriors | BLV BLV  KHÔNG ĐỘ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXTVLCOPT:http-referrer=https://giovang.co/
-https://live05.wecile.app/live/41943555.m3u8
+https://play.ubiutpp.com/live/121257228594_1733551808.flv?txSecret=f305de410eecc70dff3bd39bb77a643e&txTime=6B332CDA&t=1798512330995
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/403a12aa187f47045c18d137cd8103dc.png!w80" group-title="Football",2026-12-29 10:30 | Denver Nuggets vs Minnesota Timberwolves | BLV BLV ROCKSTAR
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://giovang.co/
 https://live05.wecile.app/live/82054853.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/9404836370542c222032ecea12e9b641.png!w80" group-title="Football",2026-12-29 12:15 | Melbourne Victory Nữ vs Wellington Phoenix Women | BLV BLV PEPSI
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXTVLCOPT:http-referrer=https://giovang.co/
-https://live05.wecile.app/live/59444581.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/basketball/team/eba4bbba15054de591179e0001ab718b.png!w80" group-title="Football",2026-12-29 15:30 | Sydney vs Melbourne Tigers | BLV BLV 247
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://giovang.co/
